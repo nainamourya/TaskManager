@@ -1,12 +1,12 @@
 import React, { useState } from "react";
 
-const Login = () => {
+const Login = ({ handleLogin }) => {
   const [Email, setEmail] = useState("");
   const [Password, setPassword] = useState("");
+
   const submitHandler = (e) => {
     e.preventDefault();
-    console.log("email is", Email);
-    console.log("password is", Password);
+    handleLogin(Email, Password);
     setEmail("");
     setPassword("");
   };
@@ -15,6 +15,7 @@ const Login = () => {
     <div className="flex h-screen w-screen items-center justify-center ">
       <div className="border-2 border-emerald-500 p-20 rounded-xl">
         <form
+          noValidate
           onSubmit={(e) => {
             submitHandler(e);
           }}
