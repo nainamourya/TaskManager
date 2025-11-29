@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+body {
+  background-color: #111;
+}
+* {
+  color: #fefafae4;
+}
+
+#tasklist {
+  /* for Firefox */
+  scrollbar-width: none;
+  /* for IE/Edge legacy */
+  -ms-overflow-style: none;
+}
+
+/* Chrome, Safari, Opera */
+#tasklist::-webkit-scrollbar {
+  display: none;
+}
+
+/* Optional: smooth scrolling */
+#tasklist {
+  scroll-behavior: smooth;
+}
